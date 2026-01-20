@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E_HAM Traffic Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>E_HAM Traffic Analysis</h1>
+<p>© Eng. Eslam El-Hashemi</p>
+
+<input id="domain"
+<ul id="suggestions"></ul>
+ placeholder="example.com">
+<button onclick="analyze()">Analyze</button>
+
+<pre id="result"></pre>
+
+<script src="app.js"></script>
+</body>
+</html>

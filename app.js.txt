@@ -1,0 +1,31 @@
+alert("JS Loaded");
+
+const domains = [
+  "google.com",
+  "facebook.com",
+  "youtube.com",
+  "twitter.com",
+  "amazon.com"
+];
+
+const input = document.getElementById("domain");
+const suggestions = document.getElementById("suggestions");
+
+input.addEventListener("input", () => {
+  const value = input.value.toLowerCase();
+  suggestions.innerHTML = "";
+
+  if (!value) return;
+
+  domains
+    .filter(d => d.startsWith(value))
+    .forEach(domain => {
+      const li = document.createElement("li");
+      li.textContent = domain;
+      li.onclick = () => {
+        input.value = domain;
+        suggestions.innerHTML = "";
+      };
+      suggestions.appendChild(li);
+    });
+});
